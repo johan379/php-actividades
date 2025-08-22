@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingrese su saldo inicial</title>
+    <link rel="stylesheet" href="../formulariotres/formulariotres.css">
+</head>
+<body>
+    <h2>FORMULARIO DE SALDO INICIAL</h2>
+
+    <form action="Procesadortres.php" method="POST">
+        <label>Saldo inicial</label>
+        <input type="number" name="saldo_inicial" required>
+        <br>
+        <br>
+
+        <label>Operaciones</label>
+        <select name="operacion" required>
+            <option value="depositar">Depositar</option>
+            <option value="retirar">Retirar</option>
+            <option value="consultar">Consultar saldo</option> 
+        </select>
+        <br>
+        <br>
+
+        <label>Monto</label>
+        <input type="number" name="valor" step="0.01">
+        <br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
